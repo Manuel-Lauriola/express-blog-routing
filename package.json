@@ -11,6 +11,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "start": "^5.1.0",
+    "watch": "^1.0.2"
   }
 }

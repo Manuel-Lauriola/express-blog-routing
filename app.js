@@ -8,4 +8,4 @@ const port = 3000
 //inserisco il middleware per i file statici
 app.use(express.static(`./imgs`))
 //importo il file posts
-const posts = require(`./routers/posts`)
+const posts = require(`./posts`)
