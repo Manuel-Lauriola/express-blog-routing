@@ -14,6 +14,8 @@ app.listen(port, () => {
   console.log(`server in ascolto sulla porta ${port}`)
 })
 //importo il file posts
-const posts = require(`./posts`)
+// const posts = require(`./posts`)
+//utilizzo il file routers per definire le rotte
+app.use(`/posts`, postsRouter)
 
 
